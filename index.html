@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Saksham Chauhan, software engineer and founder</title>
+  <meta name="description" content="Software engineer and founder of Ajnabee. Ride a 3D metro through my work in conversational AI, voice agents and full-stack products.">
+  <meta name="theme-color" content="#ffc20e">
+  <link rel="icon" href="favicon.svg">
+</head>
+<body>
+  <canvas id="view" tabindex="0" aria-label="3D metro station. Use the buttons to travel, or the page version for a plain layout."></canvas>
+
+  <main id="start" class="plate">
+    <div class="band"></div>
+    <div class="names"><h1>Saksham Chauhan</h1><span lang="hi" aria-hidden="true">सक्षम चौहान</span></div>
+    <p>I build AI that talks back, and products people use. Every station is one job, project or win.</p>
+    <div class="row">
+      <button id="enter" class="go" disabled>Loading the station</button>
+      <button id="read0" class="alt">Read as a page</button>
+    </div>
+  </main>
+
+  <div id="hud" hidden>
+    <div id="here"><i></i><div><b></b><span></span></div></div>
+    <ol id="rail" aria-label="The journey"></ol>
+    <div id="next" hidden><small>Coming up</small><b></b><span></span><p></p></div>
+    <nav id="tools">
+      <button id="bmap">Route map</button>
+      <button id="bsound" aria-pressed="true">Sound on</button>
+      <button id="bread">Read as a page</button>
+    </nav>
+    <div id="caption" role="status" aria-live="polite"></div>
+    <div id="hint"></div>
+    <div id="actions"><button id="act" class="go"></button><button id="act2" class="alt"></button></div>
+    <button id="card" aria-label="Metro card. Opens card details.">
+      <span class="stripe"></span><b>Metro Card</b><small>Saksham Chauhan</small><em id="bal"></em><u id="prog"></u>
+    </button>
+    <div id="stick" aria-hidden="true"><i></i></div>
+  </div>
+
+  <dialog id="map"></dialog>
+  <dialog id="wallet"></dialog>
+  <aside id="sheet" hidden aria-live="polite"></aside>
+  <article id="page" hidden></article>
+  <div id="fade"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
